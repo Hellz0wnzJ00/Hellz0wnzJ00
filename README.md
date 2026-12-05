@@ -1,4 +1,6 @@
 <p align="center">
+
+HellzGate is operated and published by **HellzGate LLC**, a Massachusetts limited liability company. Project and product names remain HellzGate and HellzGate C5. Business and licensing inquiries: https://hellzgate.com/contact.html.
   <img src="assets/hellz-banner.svg" alt="Hellz — HellzGate. Wireless research, hardware and firmware." width="100%">
 </p>
 
