@@ -6,6 +6,8 @@ HellzGate is operated and published by **HellzGate LLC**, a Massachusetts limite
 
 Building **HellzGate**, a multi-node wireless research platform based on ESP32-C5 hardware.
 
+**C5 FullGate v0.8.4 is in field beta.** We used tester logs to tune how the wired nodes share Wi-Fi channels. The dashboard now lets you choose Wi-Fi Only or Wi-Fi + BLE and push compatible firmware from the Master to the nodes after their one-time USB setup. [Release notes, bench results and beta tester credits](https://github.com/Hellz0wnzJ00/hellzgate#wired-firmware-beta).
+
 <p align="center">
   <img src="https://img.shields.io/badge/C-171419?style=for-the-badge&amp;logo=c&amp;logoColor=ef3340" alt="C">
   <img src="https://img.shields.io/badge/C%2B%2B-171419?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=ef3340" alt="C++">
