@@ -53,7 +53,7 @@ From the **HellzGate Project by Hellz (Sean Clossey)**. Fork it, build on it, an
   <img src="https://img.shields.io/badge/WiGLE-CONTRIBUTIONS-b51f34?style=for-the-badge&amp;labelColor=171419" alt="WiGLE contributions">
 </p>
 <p align="center">
-  <a href="https://wigle.net/"><img src="https://wigle.net/bi/7L39znEGFjs5mhnShu9kRQ.png?v=20261213" alt="Hellz WiGLE live statistics" width="300"></a>
+  <a href="https://wigle.net/"><img src="https://wigle.net/bi/7L39znEGFjs5mhnShu9kRQ.png?v=20261213" alt="Hellz WiGLE live statistics" width="200"></a>
 </p>
 
 ---
