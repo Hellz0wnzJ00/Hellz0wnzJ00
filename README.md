@@ -6,7 +6,8 @@
   <a href="https://hellzgate.com/"><strong>HellzGate</strong></a> &nbsp;·&nbsp;
   <a href="https://hellzgate.com/shop.html">Hardware</a> &nbsp;·&nbsp;
   <a href="https://hellzgate.com/flash.html">Web Flasher</a> &nbsp;·&nbsp;
-  <a href="https://discord.gg/hellzgate">Discord</a>
+  <a href="https://discord.gg/hellzgate">Discord</a> &nbsp;·&nbsp;
+  <a href="https://ko-fi.com/hellz0wnzj00">Ko-fi</a>
 </p>
 
 I’m **Hellz**. I build **HellzGate**, a wireless research platform based on the ESP32-C5. I work on the boards, enclosures and firmware, mostly in C and C++ with ESP-IDF.
