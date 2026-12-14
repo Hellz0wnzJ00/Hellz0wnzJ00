@@ -31,17 +31,13 @@ The V2 board has one master and nine node slots. The master hosts a local dashbo
 ## Field stats
 
 <p align="center">
-  <a href="https://wdgwars.pl/"><img src="https://wdgwars.pl/card/482-TTH4WCYD.svg" alt="Hellz on WDGWars" width="620"></a>
-</p>
-<p align="center">
-  <a href="https://wigle.net/"><img src="https://wigle.net/bi/7L39znEGFjs5mhnShu9kRQ.png?v=20261213" alt="Hellz on WiGLE" width="200"></a>
+  <a href="https://wdgwars.pl/"><img src="https://wdgwars.pl/card/482-TTH4WCYD.svg" alt="Hellz on WDGWars" width="400" align="middle"></a> &nbsp;
+  <a href="https://wigle.net/"><img src="https://wigle.net/bi/7L39znEGFjs5mhnShu9kRQ.png?v=20261213" alt="Hellz on WiGLE" width="200" align="middle"></a>
 </p>
 
 ## Open-source work
 
 I investigated ESP32-C5 I²C slave failures and proposed fixes acknowledged in Espressif’s [merged PR #12952](https://github.com/espressif/arduino-esp32/pull/12952).
-
-> Some people spoon, we fork. Have fun and be safe! — Hellz
 
 ---
 
