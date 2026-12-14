@@ -41,4 +41,4 @@ I investigated ESP32-C5 I²C slave failures and proposed fixes acknowledged in E
 
 ---
 
-Published by **HellzGate LLC** · Massachusetts · [Business and licensing](https://hellzgate.com/contact.html)
+Published by **HellzGate LLC** · [Business and licensing](https://hellzgate.com/contact.html)
