@@ -6,8 +6,7 @@
   <a href="https://hellzgate.com/"><strong>HellzGate</strong></a> &nbsp;·&nbsp;
   <a href="https://hellzgate.com/shop.html">Hardware</a> &nbsp;·&nbsp;
   <a href="https://hellzgate.com/flash.html">Web Flasher</a> &nbsp;·&nbsp;
-  <a href="https://discord.gg/hellzgate">Discord</a> &nbsp;·&nbsp;
-  <a href="https://ko-fi.com/hellz0wnzj00">Ko-fi</a>
+  <a href="https://discord.gg/hellzgate">Discord</a>
 </p>
 
 I’m **Hellz**. I build **HellzGate**, a wireless research platform based on the ESP32-C5. I work on the boards, enclosures and firmware, mostly in C and C++ with ESP-IDF.
@@ -28,6 +27,8 @@ The V2 board has one master and nine node slots. The master hosts a local dashbo
 | [Sense](https://github.com/Hellz0wnzJ00/hellzgate-sense) | Experimental Wi-Fi motion sensing · GPL-3.0-only |
 | [CYD](https://github.com/Hellz0wnzJ00/HellzGate-CYD) | Touchscreen companion for wired FullGate |
 | [WDGW](https://github.com/Hellz0wnzJ00/HellzGate-WDGW) | Discord commands and player cards for Watch Dogs Go Wars |
+
+Support the project on [Ko-fi](https://ko-fi.com/hellz0wnzj00) or [Patreon](https://www.patreon.com/17312938/join).
 
 ## Field stats
 
