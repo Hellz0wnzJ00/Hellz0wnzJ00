@@ -9,7 +9,7 @@
   <a href="https://discord.gg/hellzgate">Discord</a>
 </p>
 
-I’m **Hellz** (Sean Clossey). I build **HellzGate**, a wireless research platform based on the ESP32-C5. I work on the boards, enclosures and firmware, mostly in C and C++ with ESP-IDF.
+I’m **Hellz**. I build **HellzGate**, a wireless research platform based on the ESP32-C5. I work on the boards, enclosures and firmware, mostly in C and C++ with ESP-IDF.
 
 ## C5 FullGate
 
