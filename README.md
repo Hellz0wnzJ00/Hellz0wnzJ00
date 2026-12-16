@@ -15,17 +15,17 @@ I’m **Hellz**. I build **HellzGate**, a wireless research platform based on th
 
 HellzGateC5 has one Master and nine node slots. The Master hosts a local dashboard where you can check each node, manage a run, and download logs from your phone.
 
-**[Wired I²C · v0.9.8 Beta](https://hellzgate.com/flash.html)** adds live analytics, recording presets, SD fault auto-pause and per-node update progress.
+**[HellzGate firmware · v0.9.8 Beta](https://hellzgate.com/flash.html)** adds live analytics, recording presets, SD fault auto-pause and per-node update progress.
 
 ## Projects
 
 | Project | What’s inside |
 | --- | --- |
 | [HellzGate](https://github.com/Hellz0wnzJ00/hellzgate) | Hardware photos, enclosure files and field notes |
-| [I²C Cluster](https://github.com/Hellz0wnzJ00/hellzgate-i2c-cluster) | Wired HellzGateC5 firmware guide and support · Closed source |
+| [I²C Cluster](https://github.com/Hellz0wnzJ00/hellzgate-i2c-cluster) | HellzGate firmware guide and support for the I²C cluster · Closed source |
 | [ESP-NOW Cluster](https://github.com/Hellz0wnzJ00/hellzgate-espnow-cluster) | Wireless master and node firmware · MIT |
 | [Sense](https://github.com/Hellz0wnzJ00/hellzgate-sense) | Experimental Wi-Fi motion sensing · GPL-3.0-only |
-| [CYD](https://github.com/Hellz0wnzJ00/HellzGate-CYD) | Touchscreen companion for the wired HellzGateC5 |
+| [CYD](https://github.com/Hellz0wnzJ00/HellzGate-CYD) | Touchscreen companion for HellzGate C5 I²C builds |
 | [WDGW](https://github.com/Hellz0wnzJ00/HellzGate-WDGW) | Discord commands and player cards for Watch Dogs Go Wars |
 
 Support the project on [Ko-fi](https://ko-fi.com/hellz0wnzj00) or [Patreon](https://www.patreon.com/17312938/join).
